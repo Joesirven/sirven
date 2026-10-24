@@ -21,8 +21,8 @@ set -euo pipefail
 SIRVEN_REPOSITORY="Joesirven/sirven"
 
 # release pin, written by bootstrap/release.sh: the git tag, and the checksum of its archive.
-SIRVEN_PINNED_TAG="v0.2.0"
-SIRVEN_PINNED_SHA256="7750941c45a627f353362dda0a7f54e5b589cdf4e5b0f6bef78ba5e00beeb6ad"
+SIRVEN_PINNED_TAG="v0.3.0"
+SIRVEN_PINNED_SHA256="cc5f154bd1899f68201b7b5f945913d21dd566b540e88b6b8eea8a1b483f9782"
 
 # the arguments as they were given. main checks them again before it runs anything, so a download
 # cut off in its last line can never run the installer with different arguments.
