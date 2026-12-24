@@ -6,7 +6,8 @@ out/
 !.env.example
 /tmp/
 .DS_Store
-.claude/
+.claude/*
+!.claude/skills/
 dist/
 __pycache__/
 *.pyc
